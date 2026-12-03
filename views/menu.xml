@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <menuitem id="menu_hotel_root"
+              name="Hotel Guests"
+              web_icon="hotel_module,static/description/icon.png"
+              sequence="0"/>
+
+    <menuitem id="menu_hotel_master"
+              name="Guests"
+              parent="menu_hotel_root"
+              sequence="0"/>
+
+</odoo>

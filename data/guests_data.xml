@@ -1,0 +1,324 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+
+        <record id="hotel_guest_02" model="hotel.guests">
+            <field name="name">Mohammed</field>
+            <field name="ref">HG-002</field>
+            <field name="gender">male</field>
+            <field name="age">44</field>
+            <field name="phone">0501815908</field>
+            <field name="apartment_floor">gf</field>
+            <field name="apartment_number">111</field>
+            <field name="apartment_degree">normal</field>
+        </record>
+
+        <record id="hotel_guest_03" model="hotel.guests">
+            <field name="name">Sara</field>
+            <field name="ref">HG-003</field>
+            <field name="gender">female</field>
+            <field name="age">24</field>
+            <field name="phone">0566131860</field>
+            <field name="apartment_floor">ff</field>
+            <field name="apartment_number">207</field>
+            <field name="apartment_degree">normal</field>
+        </record>
+
+        <record id="hotel_guest_04" model="hotel.guests">
+            <field name="name">Abdullah</field>
+            <field name="ref">HG-004</field>
+            <field name="gender">male</field>
+            <field name="age">26</field>
+            <field name="phone">0539099603</field>
+            <field name="apartment_floor">sf</field>
+            <field name="apartment_number">327</field>
+            <field name="apartment_degree">vip</field>
+            <field name="notes">Late check-in after midnight.</field>
+        </record>
+
+        <record id="hotel_guest_05" model="hotel.guests">
+            <field name="name">Noura</field>
+            <field name="ref">HG-005</field>
+            <field name="gender">female</field>
+            <field name="age">27</field>
+            <field name="apartment_floor">tf</field>
+            <field name="apartment_number">402</field>
+            <field name="apartment_degree">vip</field>
+        </record>
+
+        <record id="hotel_guest_06" model="hotel.guests">
+            <field name="name">Faisal</field>
+            <field name="ref">HG-006</field>
+            <field name="gender">male</field>
+            <field name="age">25</field>
+            <field name="phone">0599351819</field>
+            <field name="apartment_floor">gf</field>
+            <field name="apartment_number">127</field>
+            <field name="apartment_degree">normal</field>
+        </record>
+
+        <record id="hotel_guest_07" model="hotel.guests">
+            <field name="name">Reem</field>
+            <field name="ref">HG-007</field>
+            <field name="gender">female</field>
+            <field name="age">32</field>
+            <field name="phone">0578657975</field>
+            <field name="apartment_floor">ff</field>
+            <field name="apartment_number">202</field>
+            <field name="apartment_degree">vip</field>
+        </record>
+
+        <record id="hotel_guest_08" model="hotel.guests">
+            <field name="name">Omar</field>
+            <field name="ref">HG-008</field>
+            <field name="gender">male</field>
+            <field name="age">30</field>
+            <field name="phone">0531948757</field>
+            <field name="apartment_floor">sf</field>
+            <field name="apartment_number">310</field>
+            <field name="apartment_degree">normal</field>
+        </record>
+
+        <record id="hotel_guest_09" model="hotel.guests">
+            <field name="name">Lama</field>
+            <field name="ref">HG-009</field>
+            <field name="gender">female</field>
+            <field name="age">23</field>
+            <field name="phone">0518625276</field>
+            <field name="apartment_floor">tf</field>
+            <field name="apartment_number">410</field>
+            <field name="apartment_degree">vip</field>
+            <field name="notes">Requested extra pillows.</field>
+        </record>
+
+        <record id="hotel_guest_10" model="hotel.guests">
+            <field name="name">Saad</field>
+            <field name="ref">HG-010</field>
+            <field name="gender">male</field>
+            <field name="age">54</field>
+            <field name="apartment_floor">gf</field>
+            <field name="apartment_number">102</field>
+            <field name="apartment_degree">normal</field>
+        </record>
+
+        <record id="hotel_guest_11" model="hotel.guests">
+            <field name="name">Hessa</field>
+            <field name="ref">HG-011</field>
+            <field name="gender">female</field>
+            <field name="age">36</field>
+            <field name="phone">0571049746</field>
+            <field name="apartment_floor">ff</field>
+            <field name="apartment_number">203</field>
+            <field name="apartment_degree">normal</field>
+        </record>
+
+        <record id="hotel_guest_12" model="hotel.guests">
+            <field name="name">Turki</field>
+            <field name="ref">HG-012</field>
+            <field name="gender">male</field>
+            <field name="age">20</field>
+            <field name="phone">0575291703</field>
+            <field name="apartment_floor">sf</field>
+            <field name="apartment_number">329</field>
+            <field name="apartment_degree">five_stars</field>
+        </record>
+
+        <record id="hotel_guest_13" model="hotel.guests">
+            <field name="name">Shahad</field>
+            <field name="ref">HG-013</field>
+            <field name="gender">female</field>
+            <field name="age">27</field>
+            <field name="phone">0536671276</field>
+            <field name="apartment_floor">tf</field>
+            <field name="apartment_number">425</field>
+            <field name="apartment_degree">normal</field>
+            <field name="notes">Celebrating anniversary, prepare welcome cake.</field>
+        </record>
+
+        <record id="hotel_guest_14" model="hotel.guests">
+            <field name="name">Nawaf</field>
+            <field name="ref">HG-014</field>
+            <field name="gender">male</field>
+            <field name="age">27</field>
+            <field name="phone">0568465632</field>
+            <field name="apartment_floor">gf</field>
+            <field name="apartment_number">118</field>
+            <field name="apartment_degree">normal</field>
+        </record>
+
+        <record id="hotel_guest_15" model="hotel.guests">
+            <field name="name">Joud</field>
+            <field name="ref">HG-015</field>
+            <field name="gender">female</field>
+            <field name="age">33</field>
+            <field name="apartment_floor">ff</field>
+            <field name="apartment_number">206</field>
+            <field name="apartment_degree">normal</field>
+        </record>
+
+        <record id="hotel_guest_16" model="hotel.guests">
+            <field name="name">Majed</field>
+            <field name="ref">HG-016</field>
+            <field name="gender">male</field>
+            <field name="age">53</field>
+            <field name="phone">0559952890</field>
+            <field name="apartment_floor">sf</field>
+            <field name="apartment_number">305</field>
+            <field name="apartment_degree">five_stars</field>
+        </record>
+
+        <record id="hotel_guest_17" model="hotel.guests">
+            <field name="name">Ghada</field>
+            <field name="ref">HG-017</field>
+            <field name="gender">female</field>
+            <field name="age">44</field>
+            <field name="phone">0566617603</field>
+            <field name="apartment_floor">tf</field>
+            <field name="apartment_number">415</field>
+            <field name="apartment_degree">vip</field>
+        </record>
+
+        <record id="hotel_guest_18" model="hotel.guests">
+            <field name="name">Bandar</field>
+            <field name="ref">HG-018</field>
+            <field name="gender">male</field>
+            <field name="age">47</field>
+            <field name="phone">0521590109</field>
+            <field name="apartment_floor">gf</field>
+            <field name="apartment_number">103</field>
+            <field name="apartment_degree">normal</field>
+            <field name="notes">Allergic to peanuts, inform the restaurant.</field>
+        </record>
+
+        <record id="hotel_guest_19" model="hotel.guests">
+            <field name="name">Rahaf</field>
+            <field name="ref">HG-019</field>
+            <field name="gender">female</field>
+            <field name="age">25</field>
+            <field name="phone">0559013962</field>
+            <field name="apartment_floor">ff</field>
+            <field name="apartment_number">205</field>
+            <field name="apartment_degree">vip</field>
+        </record>
+
+        <record id="hotel_guest_20" model="hotel.guests">
+            <field name="name">Yousef</field>
+            <field name="ref">HG-020</field>
+            <field name="gender">male</field>
+            <field name="age">41</field>
+            <field name="apartment_floor">sf</field>
+            <field name="apartment_number">321</field>
+            <field name="apartment_degree">normal</field>
+        </record>
+
+        <record id="hotel_guest_21" model="hotel.guests">
+            <field name="name">Wejdan</field>
+            <field name="ref">HG-021</field>
+            <field name="gender">female</field>
+            <field name="age">24</field>
+            <field name="phone">0521547280</field>
+            <field name="apartment_floor">tf</field>
+            <field name="apartment_number">416</field>
+            <field name="apartment_degree">normal</field>
+        </record>
+
+        <record id="hotel_guest_22" model="hotel.guests">
+            <field name="name">Sultan</field>
+            <field name="ref">HG-022</field>
+            <field name="gender">male</field>
+            <field name="age">42</field>
+            <field name="phone">0528084148</field>
+            <field name="apartment_floor">gf</field>
+            <field name="apartment_number">107</field>
+            <field name="apartment_degree">vip</field>
+            <field name="notes">Needs airport pickup at 6 AM.</field>
+        </record>
+
+        <record id="hotel_guest_23" model="hotel.guests">
+            <field name="name">Maha</field>
+            <field name="ref">HG-023</field>
+            <field name="gender">female</field>
+            <field name="age">41</field>
+            <field name="phone">0538885393</field>
+            <field name="apartment_floor">ff</field>
+            <field name="apartment_number">212</field>
+            <field name="apartment_degree">normal</field>
+        </record>
+
+        <record id="hotel_guest_24" model="hotel.guests">
+            <field name="name">Hamad</field>
+            <field name="ref">HG-024</field>
+            <field name="gender">male</field>
+            <field name="age">44</field>
+            <field name="phone">0533875004</field>
+            <field name="apartment_floor">sf</field>
+            <field name="apartment_number">326</field>
+            <field name="apartment_degree">normal</field>
+        </record>
+
+        <record id="hotel_guest_25" model="hotel.guests">
+            <field name="name">Afnan</field>
+            <field name="ref">HG-025</field>
+            <field name="gender">female</field>
+            <field name="age">57</field>
+            <field name="apartment_floor">tf</field>
+            <field name="apartment_number">409</field>
+            <field name="apartment_degree">normal</field>
+        </record>
+
+        <record id="hotel_guest_26" model="hotel.guests">
+            <field name="name">Ziyad</field>
+            <field name="ref">HG-026</field>
+            <field name="gender">male</field>
+            <field name="age">40</field>
+            <field name="phone">0537990751</field>
+            <field name="apartment_floor">gf</field>
+            <field name="apartment_number">116</field>
+            <field name="apartment_degree">normal</field>
+            <field name="notes">Asked for a quiet room away from the elevator.</field>
+        </record>
+
+        <record id="hotel_guest_27" model="hotel.guests">
+            <field name="name">Dana</field>
+            <field name="ref">HG-027</field>
+            <field name="gender">female</field>
+            <field name="age">43</field>
+            <field name="phone">0537265167</field>
+            <field name="apartment_floor">ff</field>
+            <field name="apartment_number">227</field>
+            <field name="apartment_degree">normal</field>
+        </record>
+
+        <record id="hotel_guest_28" model="hotel.guests">
+            <field name="name">Rakan</field>
+            <field name="ref">HG-028</field>
+            <field name="gender">male</field>
+            <field name="age">29</field>
+            <field name="phone">0522029729</field>
+            <field name="apartment_floor">sf</field>
+            <field name="apartment_number">313</field>
+            <field name="apartment_degree">normal</field>
+        </record>
+
+        <record id="hotel_guest_29" model="hotel.guests">
+            <field name="name">Atheer</field>
+            <field name="ref">HG-029</field>
+            <field name="gender">female</field>
+            <field name="age">49</field>
+            <field name="phone">0552882001</field>
+            <field name="apartment_floor">tf</field>
+            <field name="apartment_number">427</field>
+            <field name="apartment_degree">vip</field>
+        </record>
+
+        <record id="hotel_guest_30" model="hotel.guests">
+            <field name="name">Waleed</field>
+            <field name="ref">HG-030</field>
+            <field name="gender">male</field>
+            <field name="age">46</field>
+            <field name="apartment_floor">gf</field>
+            <field name="apartment_number">117</field>
+            <field name="apartment_degree">normal</field>
+        </record>
+    </data>
+</odoo>
