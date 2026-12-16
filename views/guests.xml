@@ -35,12 +35,18 @@
                             <field name="apartment_floor"/>
                             <field name="apartment_number"/>
                             <field name="apartment_degree"/>
+                            <field name="active" invisible="1"/>
                         </group>
                         <group string="Reception Notes">
                             <field name="notes" nolabel="1" placeholder="Write your notes here..."/>
                         </group>
                     </group>
                 </sheet>
+                <div class="oe_chatter">
+                    <field name="message_follower_ids" groups="base.group_user"/>
+                    <field name="activity_ids"/>
+                    <field name="message_ids"/>
+                </div>
             </form>
         </field>
     </record>
@@ -66,10 +72,17 @@
                 <filter name="filter_vip" string="VIP" domain="[('apartment_degree', '=', 'vip')]"/>
                 <separator/>
                 <filter name="filter_old_guests" string="Old Guests" domain="[('age', '&gt;' , 44)]"/>
+                <separator/>
+                <filter name="filter_archived" string="Archived" domain="[('active', '=' , False)]"/>
 
                 <group expand="0" string="Group By">
-                    <filter name="group_apartment_degree" string="Apartment Degree" context="{'group_by': 'apartment_degree'}"/>
+                    <filter name="group_apartment_degree" string="Apartment Degree"
+                            context="{'group_by': 'apartment_degree'}"/>
                 </group>
+                <searchpanel>
+                    <field name="gender" string="Gender" icon="fa-users" enable_counters="1"/>
+                    <field name="apartment_floor" string="Apartment Floor" icon="fa-building" select="multi" enable_counters="1" expand="1"/>
+                </searchpanel>
             </search>
         </field>
     </record>
@@ -80,7 +93,7 @@
         <field name="type">ir.actions.act_window</field>
         <field name="res_model">hotel.guests</field>
         <field name="view_mode">tree,form</field>
-        <field name="context">{}</field>
+        <field name="context">{'search_default_filter_male':1}</field>
         <field name="help" type="html">
             <p class="o_view_nocontent_smiling_face">
                 Create your first guest!

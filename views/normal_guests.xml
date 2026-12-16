@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="action_normal_guests" model="ir.actions.act_window">
+        <field name="name">Normal Guests</field>
+        <field name="type">ir.actions.act_window</field>
+        <field name="res_model">hotel.guests</field>
+        <field name="view_mode">tree,form</field>
+        <field name="context">{'default_apartment_degree':'normal'}</field>
+        <field name="domain">[('apartment_degree', '=', 'normal')]</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">
+                Create your first Normal Guest!
+            </p>
+        </field>
+    </record>
+
+    <menuitem id="menu_normal_guests"
+              name="Normal Guests"
+              parent="menu_hotel_master"
+              action="action_normal_guests"
+              sequence="0"/>
+
+</odoo>
