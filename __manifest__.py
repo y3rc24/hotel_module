@@ -15,6 +15,7 @@
         'views/five_stars_guests.xml',
         'views/normal_guests.xml',
         'data/guests_data.xml',
+        'views/reservation.xml',
     ],
     'installable': True,
     'application': True,
