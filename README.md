@@ -2,7 +2,7 @@
 
 An Odoo 15 module for registering hotel guests and the apartments they stay in.
 
-This is my second practice module, built during my co-op training (CAS400) at iLines while following the Odoo 15 Development Tutorials (videos 1 to 21).
+This is my second practice module, built while following the Odoo 15 Development Tutorials (videos 1 to 21).
 
 ## Features
 
